@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-smsfactor.smsFactor",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://dev.smsfactor.com/en/api/sms/getting-started"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://dev.smsfactor.com/en/api/sms/send/send-campaign"
+			}
+		]
+	}
+}
